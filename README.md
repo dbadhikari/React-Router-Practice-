@@ -12,4 +12,4 @@ The project includes basic routing setup such as Home, About, Contact pages and 
 ## 📸 Screenshot
 Here is the screenshot of the project UI:
 
-![App Screenshot](./src/assets/screenshot.png)
+![App Screenshot](./src/assets/Screenshot.png)
